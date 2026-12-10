@@ -1,0 +1,210 @@
+[
+  {
+    "style": "impasto-relief",
+    "style_name": "厚涂微缩景观",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "impasto-relief/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "857d98657517133d8d92ccb344a2458cf8bda0d5ef057f5697c27f7057ce5811"
+  },
+  {
+    "style": "impasto-relief",
+    "style_name": "厚涂微缩景观",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "impasto-relief/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "288939e3d7a68bb7d7d5c0014ea2fe5c2f96b568ff34c4bd8ecbe55dc6bf3006"
+  },
+  {
+    "style": "isometric-blocks",
+    "style_name": "等距治愈积木",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "isometric-blocks/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "d9dcc504abe9f23b2d972dfdfd3cca66d4d7a5622c7e18d15fa68297d3c1509b"
+  },
+  {
+    "style": "isometric-blocks",
+    "style_name": "等距治愈积木",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "isometric-blocks/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "86f548c9099ed4e5b03ae9eaa9f22988f8022615c725ac2f526310643077f8ba"
+  },
+  {
+    "style": "pen-wash",
+    "style_name": "观察式钢笔淡彩",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "pen-wash/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "29fcfae244282fe07b9652398be728e15bf92991699a3190a5c510c0cf35d13f"
+  },
+  {
+    "style": "pen-wash",
+    "style_name": "观察式钢笔淡彩",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "pen-wash/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "90e0f67da5bf1574ffa0e9b1794ca32bc9d236b86c57d269915dda335eb732a6"
+  },
+  {
+    "style": "paper-archive",
+    "style_name": "纸质档案拼贴",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "paper-archive/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "11c67d6796320e3bebdc13782e8fb68c1ee97035efdb2b50353abd58a6178c33"
+  },
+  {
+    "style": "paper-archive",
+    "style_name": "纸质档案拼贴",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "paper-archive/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "4562224ac5342d81b039bb57557d5fd7ffbb8bc961eceaf5ed42e9e81cd8ae80"
+  },
+  {
+    "style": "pixel-dissolve",
+    "style_name": "像素消融风景",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "pixel-dissolve/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "782662e42ab82e05a5cde836047a4b870ef4da7278e8c9676766cada0abf4c44"
+  },
+  {
+    "style": "pixel-dissolve",
+    "style_name": "像素消融风景",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "pixel-dissolve/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "caa036ee473d1a731c6e01efcb98efd213b367756e7bdd1d8092fc5bc5e5889f"
+  },
+  {
+    "style": "marker-doodle",
+    "style_name": "马克笔涂鸦",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "marker-doodle/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "2e26f51c12ada0bb6c434d20ccf6be912ee2a123f153dc2c9539fe8d193a0278"
+  },
+  {
+    "style": "marker-doodle",
+    "style_name": "马克笔涂鸦",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "marker-doodle/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "73a26a1cd8e411f0f2d2f255a5db75579d499e7f7c9c3389ee8caedcfa534502"
+  },
+  {
+    "style": "retro-oil",
+    "style_name": "复古油笔画",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "retro-oil/01-brick-window.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "ef5f82d8387443c72675d06ccb1ae4e8f95307c0043aebd32c3ec658406d5636"
+  },
+  {
+    "style": "retro-oil",
+    "style_name": "复古油笔画",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "retro-oil/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": false,
+    "sha256": "f1a46fba49bb954a75a6c196658bee498e1bf7c8e45f76e3104f850c28867f94"
+  },
+  {
+    "style": "fairy-sticker",
+    "style_name": "童话贴纸",
+    "subject": "砖墙窗边",
+    "role": "generated-example",
+    "file": "fairy-sticker/01-brick-window.png",
+    "pixels": [
+      1089,
+      1444
+    ],
+    "alpha": true,
+    "sha256": "2204e27f1d60edd75d967e991817a4f4b394f5845b710388c03dd958f702e201"
+  },
+  {
+    "style": "fairy-sticker",
+    "style_name": "童话贴纸",
+    "subject": "红墙墨镜",
+    "role": "generated-example",
+    "file": "fairy-sticker/02-red-wall-sunglasses.png",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "alpha": true,
+    "sha256": "1064771929d17580d8327065f0a0b9ae821d9fbced27af4316f571e011f4cd76"
+  }
+]

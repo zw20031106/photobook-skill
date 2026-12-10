@@ -1,0 +1,75 @@
+{
+  "title": "影像纪念书",
+  "style": "vintage-archive",
+  "trim_mm": [
+    148,
+    210
+  ],
+  "bleed_mm": 3,
+  "margins_mm": {
+    "inner": 18,
+    "outer": 12,
+    "top": 12,
+    "bottom": 16
+  },
+  "assets": {
+    "A001": {
+      "path": "assets/source/example.jpg"
+    },
+    "A002": {
+      "path": "assets/derived/example-doodle.png",
+      "source_id": "A001",
+      "revision": "v01"
+    }
+  },
+  "cover": {
+    "front": {
+      "layout": "single",
+      "title": "影像纪念书",
+      "images": [
+        {
+          "id": "A001",
+          "fit": "contain"
+        }
+      ]
+    },
+    "back": {
+      "layout": "text",
+      "body": "一个故事的结束，也是下一次见面的开始。"
+    }
+  },
+  "pages": [
+    {
+      "chapter": "序章",
+      "layout": "chapter",
+      "title": "开场",
+      "subtitle": "一份私人影像记录",
+      "body": "在这里写下序章文案。",
+      "images": [
+        {
+          "id": "A001",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "chapter": "日常",
+      "layout": "pair",
+      "title": "照片里的一个时刻",
+      "body": "在这里写下本页正文。",
+      "images": [
+        {
+          "id": "A001",
+          "caption": "原片",
+          "fit": "contain"
+        },
+        {
+          "id": "A002",
+          "caption": "涂鸦转绘",
+          "fit": "contain"
+        }
+      ],
+      "show_asset_ids": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+* { box-sizing: border-box }
+html, body { margin: 0; padding: 0 }
+body { color: var(--ink); font-family: var(--body) }
+.page {
+  width: var(--width); height: var(--height); position: relative;
+  display: flex; flex-direction: column; gap: var(--gap);
+  padding: calc(var(--bleed) + var(--top)) calc(var(--bleed) + var(--right))
+           calc(var(--bleed) + var(--bottom)) calc(var(--bleed) + var(--left));
+  overflow: hidden; background: var(--paper); color: var(--ink); break-after: page;
+  print-color-adjust: exact; -webkit-print-color-adjust: exact;
+}
+.page:last-child { break-after: auto }
+.page.tone-dark { --paper: #222726; --ink: #F4EEE4; --muted: #D5CCC0; --accent: #E4B6A3; --rule: #606865 }
+.header, .copy, .caption, .chapter, .folio, .sub { overflow-wrap: anywhere }
+.header { flex: none }
+.chapter { color: var(--accent); font-size: 9pt; font-weight: 600; margin-bottom: 2mm }
+h1 { font-family: var(--heading); font-size: 25pt; line-height: 1.22; margin: 0 }
+.sub { color: var(--muted); font-size: 11pt; line-height: 1.4; margin-top: 2mm }
+.copy { margin: 0; white-space: pre-wrap; font-size: 10pt; line-height: 1.55; flex: none }
+.folio { position: absolute; bottom: calc(var(--bleed) + 4mm); right: calc(var(--bleed) + var(--right)); color: var(--muted); font-size: 8pt }
+.side-left .folio { right: auto; left: calc(var(--bleed) + var(--left)) }
+.images { flex: 1 1 0; min-height: 0; display: grid; gap: var(--gap); grid-auto-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr) }
+.images.pair, .images.grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.images.one-big-two-small { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1.4fr) minmax(0, 1fr) }
+.images.one-big-two-small figure:first-child { grid-column: 1 / -1 }
+figure { margin: 0; min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 1.5mm }
+.photo { flex: 1; min-height: 0; position: relative; background: var(--image-edge) }
+.photo img { position: absolute; width: 100%; height: 100%; inset: 0 }
+.caption { color: var(--muted); font-size: 8.5pt; line-height: 1.3; white-space: pre-wrap }
+.chapter-page .header, .cover .header { border-top: 0.35mm solid var(--accent); padding-top: 4mm }
+.text-page .copy { margin-top: 5mm }
+.full-bleed-page .images { position: absolute; inset: 0; z-index: 0 }
+.full-bleed-page .header, .full-bleed-page .copy {
+  z-index: 1; position: relative; color: white; background: rgba(25,29,29,.85); padding: 3mm 4mm;
+}
+.full-bleed-page .header { margin-top: auto }
+.full-bleed-page .header .sub, .full-bleed-page .header .chapter { color: #F4EEE4 }
+.full-bleed-page .caption { position: absolute; top: calc(var(--bleed) + var(--top)); left: calc(var(--bleed) + var(--left)); right: calc(var(--bleed) + var(--right)); color: white; background: rgba(25,29,29,.85); padding: 2mm; z-index: 2 }
+.full-bleed-page .folio { z-index: 2; color: white; background: rgba(25,29,29,.85); padding: 0.5mm 1mm }

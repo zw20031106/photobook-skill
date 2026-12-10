@@ -1,0 +1,54 @@
+{
+  "vintage-archive": {
+    "label": "复古影像档案",
+    "paper": "#F3EFE5",
+    "ink": "#292A27",
+    "muted": "#645D52",
+    "accent": "#984837",
+    "rule": "#CDBFAD",
+    "heading": "Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif",
+    "body": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif",
+    "gap_mm": 5,
+    "image_edge": "#E7DECE",
+    "direction": "纸米色、深页做章节停顿，照片保持真实纹理，文案适合带日期观察和克制幽默。"
+  },
+  "quiet-gallery": {
+    "label": "留白摄影集",
+    "paper": "#F8F8F4",
+    "ink": "#23312D",
+    "muted": "#46514B",
+    "accent": "#34554D",
+    "rule": "#D0D8D0",
+    "heading": "Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif",
+    "body": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif",
+    "gap_mm": 8,
+    "image_edge": "#EEEEE8",
+    "direction": "大间距、低密度、单幅与跨页留白为主，短文案记录片段。"
+  },
+  "paper-journal": {
+    "label": "纸质生活手账",
+    "paper": "#FFF3DE",
+    "ink": "#3D2C28",
+    "muted": "#664F48",
+    "accent": "#A13C52",
+    "rule": "#E1BEA4",
+    "heading": "Kaiti SC, KaiTi, Noto Serif CJK SC, serif",
+    "body": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif",
+    "gap_mm": 4,
+    "image_edge": "#F7E4CC",
+    "direction": "暖色页、手写章题和贴纸少量点缀，连拍与生活对白可成组。"
+  },
+  "editorial-magazine": {
+    "label": "纪实杂志编辑",
+    "paper": "#F6F7F8",
+    "ink": "#162538",
+    "muted": "#37485F",
+    "accent": "#194E8A",
+    "rule": "#BBC8D6",
+    "heading": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif",
+    "body": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif",
+    "gap_mm": 3.5,
+    "image_edge": "#E5EBF1",
+    "direction": "紧凑网格、主从构图、信号色标题，图注清楚交代画面信息。"
+  }
+}
